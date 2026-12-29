@@ -1,4 +1,4 @@
-![James Song · Full-stack Developer · Open to work](./banner.svg?henesys=1)
+![James Song · Full-stack Developer · Open to work](https://raw.githubusercontent.com/ABJUNG/ABJUNG/ad45351cbf779281746c4471003c08a454c6cf82/banner.svg)
 
 안녕하세요, **신입 풀스택 개발자**로 일할 기회를 찾고 있는 **송동욱**입니다.  
 Spring Boot와 React로 PC 부품 가격부터 LCK 선수 빌드까지, 복잡한 데이터를 쉽게 비교할 수 있는 웹 서비스를 만듭니다.
