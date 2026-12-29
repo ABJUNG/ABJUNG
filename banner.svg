@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="260" viewBox="0 0 1080 260">
+<title>ABJUNG · Full-stack Developer · Open to work</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#091526"/><stop offset="1" stop-color="#162e4d"/></linearGradient>
+<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#89ffed"/><stop offset="1" stop-color="#42a3fa"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.3" fill="#94cfff" opacity=".27"/></pattern>
+</defs>
+<rect width="1080" height="260" rx="22" fill="url(#bg)"/>
+<path d="M630 0H1050V260H630Z" fill="url(#dots)"/>
+<g font-family="Arial, sans-serif">
+<circle cx="60" cy="54" r="13" fill="#56f2bd" opacity=".14"/><circle cx="60" cy="54" r="6" fill="#56f2bd"/>
+<text x="82" y="61" font-size="19" font-weight="bold" letter-spacing="3" fill="#7bf6cd">OPEN TO WORK</text>
+<text x="48" y="147" font-size="68" font-weight="bold" letter-spacing="-2.8" fill="#f4f9ff">Full-stack Developer<tspan fill="#63ead5">.</tspan></text>
+<text x="52" y="209" font-size="26" fill="#bbcee9"><tspan font-weight="bold" fill="#fff">ABJUNG</tspan><tspan dx="22" fill="#62809f">/</tspan><tspan dx="22">Spring Boot  +  React</tspan></text>
+</g>
+<g transform="translate(871 84)" stroke-linejoin="round">
+<g transform="translate(0 92)"><path d="M-118 0V9L0 64 118 9V0" fill="#173f74" stroke="#75cdfa" stroke-width="1.5"/><path d="M-118 0L0 -55 118 0 0 55Z" fill="#5974e9" stroke="#a3f7ff" stroke-width="2"/></g>
+<g transform="translate(0 46)"><path d="M-118 0V9L0 64 118 9V0" fill="#173f74" stroke="#75cdfa" stroke-width="1.5"/><path d="M-118 0L0 -55 118 0 0 55Z" fill="#369cf7" stroke="#a3f7ff" stroke-width="2"/></g>
+<g transform="translate(0 0)"><path d="M-118 0V9L0 64 118 9V0" fill="#173f74" stroke="#75cdfa" stroke-width="1.5"/><path d="M-118 0L0 -55 118 0 0 55Z" fill="url(#glass)" stroke="#a3f7ff" stroke-width="2"/></g>
+<path d="M-23 -12L-48 0 -23 12M23 -12L48 0 23 12M12 -19L-12 19" fill="none" stroke="#103052" stroke-width="7" stroke-linecap="round"/>
+</g></svg>
